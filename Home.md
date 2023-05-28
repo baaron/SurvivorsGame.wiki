@@ -13,7 +13,8 @@ _Voici les règles actuelles du jeu :_
 
 
 # 🕹️ JEU ET DÉROULEMENT
-Je crée et adapte le jeu au fur et à mesure. J'ai pas encore toutes les réponses...
+* Je suis Valon, le Mâitre du Jeu.
+* Je crée et adapte le jeu au fur et à mesure. J'ai pas encore toutes les réponses...
 
 # 🗳️ VOTES
 
