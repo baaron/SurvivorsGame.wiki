@@ -12,10 +12,10 @@
 _Voici les règles actuelles du jeu :_
 
 
-# Déroulement : 
+# 🕹️ JEU ET DÉROULEMENT
 Je crée et adapte le jeu au fur et à mesure. J'ai pas encore toutes les réponses...
 
-# 🗳️ **VOTES**
+# 🗳️ VOTES
 
 * Chaque dimanche, un participant sera choisi à la majorité pour être supprimé du groupe. 
 * Un seul vote par participant
@@ -23,15 +23,15 @@ Je crée et adapte le jeu au fur et à mesure. J'ai pas encore toutes les répon
 * Les votes se dérouleront entre 09h00 et 21h00
 * Résultat le Dimanche soir 
 
-# 🫂 **GROUPES**
+# 🫂 GROUPES
 
 * Si vous créer des groupes, communauté secrète, il **FAUT** obligatoirement m’ajouter, histoire que j’ai une vision d’ensemble des participants et des stratégies. Motif de "Option -> Supprimer du groupe"
 * Pour plus de clarté dans les messages : mettez **[SGF]** devant le nom du groupe (Survivor Game Faction)
 * Idéalement il faudrait que je sois admin comme ça je peux supprimer les supprimés
 
-# 🃏 **CARTES** 
+# 🃏 CARTES
 
-## **35 POWER CARDS** 
+## 35 POWER CARDS
 
 ### Types de cartes :
 `Immunité` `Death` `Calamité` `Vol` `Résurrection` `Information`   
@@ -56,7 +56,13 @@ Je crée et adapte le jeu au fur et à mesure. J'ai pas encore toutes les répon
 **Information**
 * TBA.
 
-## **6 HONORIFIC CARDS**
+## 🏅 6 HONORIFIC CARDS
+* TBA.
+
+### Comment les gagnés/trouvés  :
+* Je laisse des indices sur whatsapp, dans les images et autres. 
+* Souvent le plus rapide gagne.
+* La chance, tirage au sort
 * TBA.
 
 # 4️⃣ Amusez-vous bien ❤️
