@@ -65,7 +65,10 @@ Je crée et adapte le jeu au fur et à mesure. J'ai pas encore toutes les répon
 * La chance, tirage au sort
 * TBA.
 
-# 4️⃣ Amusez-vous bien ❤️
+# ❤️ Amusez-vous bien 
+ * On est là pour le plaisir !
  * Dans la joie et la bonne humeur, tout abus sera sanctionné.
+ * Doser les memes et vidéo dans le groupe, c'est pas vos amis...
+
 
 _PS: TBA = To Be Announced / Va être présenter bientôt_
