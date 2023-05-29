@@ -4,12 +4,17 @@
 
 Carte | Description
 --|--
-<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/one_immunity_01.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/one_immunity_01.png" height="300"></a> | <h3>One Immunity</h3> _Cette carte ne peut-être jouée qu'une fois._ <br/><br/> A jouer avant la fin d'un vote. <br/>Non transmissible. <br/>Utilisable qu'une seule fois dans le jeu.
-<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/your_immunity.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/your_immunity.png" height="300"></a> | <h3>Your Immunity</h3> _Cette carte ne peut-être jouée que pour sauver quelqu'un d'autre.<br/>Elle appartient au dernier joueur sauvé._ <br/><br/> A jouer avant la fin d'un vote. <br/>Non transmissible. <br/>Utilisable qu'une seule fois dans le jeu.
+<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/one_immunity_01.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/one_immunity_01.png" height="300" width="175"></a> | <h3>One Immunity</h3> _Cette carte ne peut-être jouée qu'une fois._ <br/><br/> A jouer avant la fin d'un vote. <br/>Non transmissible. <br/>Utilisable qu'une seule fois dans le jeu.
+<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/your_immunity.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/your_immunity.png" height="300" width="175"></a> | <h3>Your Immunity</h3> _Cette carte ne peut-être jouée que pour sauver quelqu'un d'autre.<br/>Elle appartient au dernier joueur sauvé._ <br/><br/> A jouer avant la fin d'un vote. <br/>Non transmissible. <br/>Utilisable qu'une seule fois dans le jeu.
+
+## Informations 
+Carte | Description
+--|--
+<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/jinn.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/jinn.png" height="300" width="175"></a> | <h3>Jinn of Omniscence</h3> _Tu as trouvé la carte Jinn qui te permet d'avoir 3 voeux. Tu peux me poser 3 questions. <br/>Je te dirais la vérité. Je déciderai si la réponse peut-être donnée ou non. <br/> si c'est non, tu peux me poser une autre question. <br/>Dès que tu aura fais tes 3 voeux, Je retournerai dans ma fiole et j'irais chercher un nouveau maître._ <br/><br/> A jouer n'importe quand.<br/>Non transmissible.
 
 ## Game Master Cards (Carte MJ)
 
 Carte | Description
 --|--
-<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png" height="300"></a> | <h3>Dos de carte</h3> _Aucun pouvoir, juste pour faire joli_
-<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/tutorial_completed.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/tutorial_completed.png" height="300"></a> | <h3>Tutorial Completed</h3> _Le vrai jeu peut maintenant commencer._ <br/><br/> Carte spéciale MJ. A jouer avant la fin du premier vote. <br/>Non transmissible. <br/>Utilisable qu'une seule fois dans le jeu.
+<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png" height="300" width="175"></a> | <h3>Dos de carte</h3> _Aucun pouvoir, juste pour faire joli_
+<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/tutorial_completed.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/tutorial_completed.png" height="300" width="175"></a> | <h3>Tutorial Completed</h3> _Le vrai jeu peut maintenant commencer._ <br/><br/> Carte spéciale MJ. A jouer avant la fin du premier vote. <br/>Non transmissible. <br/>Utilisable qu'une seule fois dans le jeu.
