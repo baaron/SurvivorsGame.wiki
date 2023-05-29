@@ -3,7 +3,7 @@
 >Le monde est un endroit dangereux et imprévisible. Vous êtes maintenant dans le jeu de survie le plus difficile de votre vie.
 >Il n’y a aucune règle concernant les votes. Vous pouvez créer des factions ou des communautés secrètes pour vous aider à survivre.
 >Vous devrez vous battre contre vos adversaires et contre vous-même. Vous devrez faire preuve de ruse et de stratégie pour rester en vie. 
->Qui sera votre ami ou votre ennemi ?
+>Qui sera votre ami ou votre ennemi ? la carte a été trouvée ici, mais c'est là c'est trop tard.
 >Mais si vous réussissez, vous serez récompensé par la gloire et la fortune* 
 >Vous avez une chance de prouver que vous êtes plus fort que tout cela. Vous avez une chance de montrer que vous êtes un vrai survivant.
 >Êtes-vous prêt ?
@@ -38,9 +38,8 @@ _Voici les règles actuelles du jeu :_
 `Immunité` `Death` `Calamité` `Vol` `Résurrection` `Information`   
 
 **Immunités**
-* A utiliser ***AVANT*** la fin des votes.
-* Utilisable qu'une fois dans le jeu.
-* Non transmissible.
+* One Immunity
+* Your Immunity
 
 **Death**
 * TBA.
@@ -55,7 +54,7 @@ _Voici les règles actuelles du jeu :_
 * TBA.
 
 **Information**
-* TBA.
+* Jinn of Omniscience
 
 ## 🏅 6 HONORIFIC CARDS
 * TBA.
