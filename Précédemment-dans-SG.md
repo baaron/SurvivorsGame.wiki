@@ -7,4 +7,4 @@ _Prochaine carte à trouver : "Jinn"_
 * Première carte d’immunité trouvée dans mon statut WhatsApp.
 * Première victime du VOTE : Julien avec 25 votes.
 * Carte "Tutoriel Completed" a été jouée par le Maître du Jeu.
-* Carte "Your immunity" a trouvé un nouveau propriétaire.
+* Carte "Your immunity" a trouvé un nouveau propriétaire -> Julien
