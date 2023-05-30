@@ -1,7 +1,8 @@
-_Prochaine carte à trouver : "Jinn"_
+_Prochaine carte à trouver : TBA._
 
 ### Semaine 2
-*  Première carte Jinn trouvée dans le texte de la page wiki.
+* Première carte Jinn trouvée dans le texte de la page wiki.
+* Deuxième carte Jinn trouvée dans le texte WhatsApp.
 
 ### Semaine 1
 * Première carte d’immunité trouvée dans mon statut WhatsApp.
