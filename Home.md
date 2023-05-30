@@ -13,7 +13,7 @@ _Voici les règles actuelles du jeu :_
 
 
 # 🕹️ JEU ET DÉROULEMENT
-* Je suis Valon, le Maître du Jeu. 
+* Je suis Valon, le Maître du Jeu. Je ne mens jamais.
 * Je crée et adapte le jeu au fur et à mesure. J'ai pas encore toutes les réponses...
 
 # 🗳️ VOTES
@@ -30,48 +30,11 @@ _Voici les règles actuelles du jeu :_
 * Pour plus de clarté dans les messages : mettez **[SGF]** devant le nom du groupe (Survivor Game Faction)
 * Idéalement il faudrait que je sois admin comme ça je peux supprimer les supprimés
 
-# 🃏 CARTES
-
-## 35 POWER CARDS
-
-### Types de cartes :
-`Immunité` `Death` `Calamité` `Vol` `Résurrection` `Information`   
-
-**Immunités**
-* One Immunity
-* Your Immunity
-
-**Death**
-* TBA.
-
-**Calamité**
-* TBA.
-
-**Vol**
-* TBA.
-
-**Résurrection**
-* TBA.
-
-**Information**
-* Jinn of Omniscience
-
-## 🏅 6 HONORIFIC CARDS
-* TBA.
-
-## 👺 GAME MASTER CARDS
-* Tutorial Completed 
-
-### Comment les gagnés/trouvés  :
-* Je laisse des indices sur whatsapp, dans les images et autres. 
-* Souvent le plus rapide gagne.
-* La chance, tirage au sort
-* TBA.
-
 # ❤️ Amusez-vous bien 
  * On est là pour le plaisir !
  * Dans la joie et la bonne humeur, tout abus sera sanctionné.
  * Doser les memes et vidéos dans le groupe, c'est pas vos amis...
+ * Dormez quand même :)
 
 
 _PS: TBA = To Be Announced / Va être présenter bientôt_
