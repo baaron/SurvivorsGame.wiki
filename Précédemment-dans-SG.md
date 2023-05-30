@@ -1,1 +1,10 @@
-TBA.
+_Prochaine carte à trouver : "Jinn" _
+
+### Semaine 2
+*  Première carte Jinn trouvée dans le texte de la page wiki.
+
+### Semaine 1
+* Première carte d’immunité trouvée dans mon statut WhatsApp.
+* Première victime du VOTE : Julien avec 25 votes.
+* Carte "Tutoriel Completed" a été jouée par le Maître du Jeu.
+* Carte "Your immunity" a trouvé un nouveau propriétaire.
