@@ -1,4 +1,4 @@
-_Prochaine carte à trouver : TBA._ (Laisser moi le temps de créer des nouvelles cartes 😭)
+_Prochaine carte à trouver : "Jinn of People". le 01.06.2023 à 12:12_
 
 ### Semaine 2
 * Première carte Jinn trouvée dans le texte de la page wiki.
