@@ -1,4 +1,4 @@
-_Prochaine carte à trouver : TBA._
+_Prochaine carte à trouver : Immunité_
 
 ### Semaine 2
 * Première carte Jinn trouvée dans le texte de la page wiki.
