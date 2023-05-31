@@ -15,7 +15,6 @@
 * TBA.
 
 
-
 ## Immunités
 
 Carte | Description
@@ -36,6 +35,12 @@ Carte | Description
 --|--
 <a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png" height="300" width="175"></a> | <h3>Dos de carte</h3> _Aucun pouvoir, juste pour faire joli_
 <a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/tutorial_completed.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/tutorial_completed.png" height="300" width="175"></a> | <h3>Tutorial Completed</h3> _Le vrai jeu peut maintenant commencer._ <br/><br/> Carte spéciale MJ. A jouer avant la fin du premier vote. <br/>Non transmissible. <br/>Utilisable qu'une seule fois dans le jeu.
+
+
+***
+
+
+
 
 
 
