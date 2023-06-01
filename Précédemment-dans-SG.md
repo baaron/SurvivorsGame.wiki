@@ -1,4 +1,4 @@
-_Prochaine carte à trouver : TBA.
+_Prochaine carte à trouver : TBA._
 
 ### Semaine 2
 * Première carte Jinn trouvée dans le texte de la page wiki.
