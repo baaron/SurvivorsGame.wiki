@@ -1,9 +1,10 @@
-_Prochaine carte à trouver : "Jinn of People". le 01.06.2023 à 12:12_
+_Prochaine carte à trouver : TBA.
 
 ### Semaine 2
 * Première carte Jinn trouvée dans le texte de la page wiki.
 * Deuxième carte Jinn trouvée dans le texte WhatsApp.
 * Deuxième carte d’Immunité trouvée dans l'image WhatsApp.
+* Troisième carte Jinn trouvée ! (elle était en G4)
 
 ### Semaine 1
 * Première carte d’immunité trouvée dans mon statut WhatsApp.
