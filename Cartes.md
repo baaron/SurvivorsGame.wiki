@@ -20,7 +20,7 @@
 Carte | Description
 --|--
 <a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/one_immunity_01.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/one_immunity_01.png" height="300" width="175"></a> | <h3>One Immunity</h3> _Cette carte ne peut-être jouée qu'une fois._ <br/><br/> A jouer avant la fin d'un vote. <br/>Non transmissible. <br/>Utilisable qu'une seule fois dans le jeu.
-<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/your_immunity.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/your_immunity.png" height="300" width="175"></a> | <h3>Your Immunity</h3> _Cette carte ne peut-être jouée que pour sauver quelqu'un d'autre.<br/>Elle appartient au dernier joueur sauvé._ <br/><br/> A jouer avant la fin d'un vote. <br/>Non transmissible. <br/>Utilisable qu'une seule fois dans le jeu.
+<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/your_immunity.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/your_immunity.png" height="300" width="175"></a> | <h3>Your Immunity</h3> _Cette carte ne peut-être jouée que pour sauver quelqu'un d'autre.<br/>Elle appartient au dernier joueur sauvé._ <br/><br/> A jouer avant la fin d'un vote. <br/>Non transmissible.
 
 ## Informations 
 Carte | Description
