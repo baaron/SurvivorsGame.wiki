@@ -4,6 +4,8 @@ _Prochaine carte à trouver : TBA._
 * Jinn of Illusion à été trouvé dans l'image en haut de la tour Burj Khalifa
 * Réponse du Jinn of People :
 > 1. Sacha
+> 2. Sacha
+> 3. Sacha
 * Victime de la semaine : Aldon
 
 ### Semaine 5
