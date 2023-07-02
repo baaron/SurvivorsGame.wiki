@@ -1,13 +1,27 @@
-_Prochaine carte à trouver : Jinn of Illusion_
+_Prochaine carte à trouver : TBA._
+
+### Semaine 6
+* Jinn of Illusion à été trouvé dans l'image en haut de la tour Burj Khalifa
+* Réponse du Jinn of People :
+> 1. Sacha
+* Victime de la semaine : TBA...
 
 ### Semaine 5
+* Réponse du Jinn of People : 
+> 1. Deux cartes immunités ont été utilisées depuis le début de la partie
+> 2. Il y a 15 sous groupes.
+> 3. Il y a eu 4 événements "coups de putes" depuis le début de la partie qui ont déterminé la suite du jeu
+
+
 * Jinn of People à été trouvé 
+* Victime de la semaine : Timothy
 
 ### Semaine 4
-TBA.
+* Victime de la semaine : Marcus
+* Réponse du Jinn of People : Sacha
 
 ### Semaine 3
-TBA.
+* Victime de la semaine : Uyen
 
 ### Semaine 2
 * Première carte Jinn trouvée dans le texte de la page wiki.
