@@ -19,8 +19,8 @@
 
 Carte | Description
 --|--
-<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/one_immunity_01.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/one_immunity_01.png" height="300" width="175"></a> | <h3>One Immunity</h3> _Cette carte ne peut-être jouée qu'une fois._ <br/><br/> A jouer avant la fin d'un vote. <br/>Non transmissible. <br/>Utilisable qu'une seule fois dans le jeu.
-<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/your_immunity.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/your_immunity.png" height="300" width="175"></a> | <h3>Your Immunity</h3> _Cette carte ne peut-être jouée que pour sauver quelqu'un d'autre.<br/>Elle appartient au dernier joueur sauvé._ <br/><br/> A jouer avant la fin d'un vote. <br/>Non transmissible. <br/>Utilisable qu'une seule fois dans le jeu.
+<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/one_immunity_01.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/one_immunity_01.png" height="300" width="175"></a> | <h3>One Immunity</h3> _Cette carte ne peut-être jouée qu'une fois._ <br/><br/> A jouer avant la fin d'un vote. <br/>Non transmissible. <br/>Utilisable qu'une seule fois durant le jeu.
+<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/your_immunity.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/your_immunity.png" height="300" width="175"></a> | <h3>Your Immunity</h3> _Cette carte ne peut-être jouée que pour sauver quelqu'un d'autre.<br/>Elle appartient au dernier joueur sauvé._ <br/><br/> A jouer avant la fin d'un vote. <br/>Non transmissible. <br/>Utilisable qu'une seule fois durant le jeu.
 
 ## Informations 
 Carte | Description
@@ -32,17 +32,17 @@ Carte | Description
 ## Calamité 
 Carte | Description
 --|--
-<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png" height="300" width="175"></a> | <h3>Multiplication</h3> _Ton vote compte x5._ <br/><br/> A jouer avant la fin d'un vote. <br/>Non transmissible. <br/>Utilisable qu'une seule fois dans le jeu.
+<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png" height="300" width="175"></a> | <h3>Multiplication</h3> _Ton vote compte x5._ <br/><br/> A jouer avant la fin d'un vote. <br/>Non transmissible. <br/>Utilisable qu'une seule fois durant le jeu.
 
 ## Death
 Carte | Description
 --|--
-<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png" height="300" width="175"></a> | <h3>Thanatos</h3> _Inflige la mort à qui bon te semble._ <br/><br/> A jouer n'importe quand. <br/>Non transmissible. <br/>Utilisable qu'une seule fois dans le jeu. <br/> Chance de réussite 90%.
+<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png" height="300" width="175"></a> | <h3>Thanatos</h3> _Inflige la mort à qui bon te semble._ <br/><br/> A jouer n'importe quand. <br/>Non transmissible. <br/>Utilisable qu'une seule fois durant le jeu. <br/> Chance de réussite 90%.
 
 ## Revive
 Carte | Description
 --|--
-<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png" height="300" width="175"></a> | <h3>Plume de Phenix</h3> _Permet de revenir à la vie._ <br/><br/> A jouer n'importe quand. <br/>Transmissible. <br/>Utilisable qu'une seule fois dans le jeu.
+<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png" height="300" width="175"></a> | <h3>Plume de Phenix</h3> _Permet de revenir à la vie._ <br/><br/> A jouer n'importe quand. <br/>Transmissible. <br/>Utilisable qu'une seule fois durant le jeu.
 
 
 ## Game Master Cards (Carte MJ)
