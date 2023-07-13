@@ -1,4 +1,4 @@
-_Prochaine carte à trouver : TBA._
+_Prochaine carte à trouver : Immunité._
 
 
 ### Semaine 7
