@@ -1,7 +1,23 @@
 _Prochaine carte à trouver : TBA._
 
+
+### Semaine 7
+
+* Mot croisé ! 5 cartes gagnée !
+  * 2x Immunités, 1x Revive, 1x Death, 1x Vote
+
+* Victime de la semaine : 7 personnes avec la carte "Checkpoint* 
+  * Jimmy
+  * Patrick Braillard 
+  * Aude Bally 
+  * Nazanin 
+  * Marie-Anne Menu 
+  * Marigona
+  * Dren 
+
 ### Semaine 6
-* Jinn of Illusion à été trouvé dans l'image en haut de la tour Burj Khalifa
+* Jinn of Illusion a été trouvé dans l'image en haut de la tour Burj Khalifa
+* Carte "Multiplication" a été trouvée grave à l'énigme : réponse : 5A
 * Réponse du Jinn of People :
 > 1. Sacha
 > 2. Sacha
