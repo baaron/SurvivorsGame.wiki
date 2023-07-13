@@ -29,6 +29,22 @@ Carte | Description
 <a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/jinn_of_illusions.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/jinn_of_illusions.png" height="300" width="175"></a> | <h3>Jinn of Illusions</h3> _Tu as trouvé la carte Jinn qui te permet d'avoir 3 voeux. Tu peux me poser 3 questions. <br/>Je te dirais la vérité. Je déciderai si la réponse peut-être donnée ou non. <br/> Si c'est non, tu peux me poser une autre question. <br/>Dès que tu aura fais tes 3 voeux, Je retournerai dans ma fiole et j'irais chercher un nouveau maître._ <br/><br/> A jouer n'importe quand.<br/>Non transmissible.
 <a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/jinn_of_people.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/jinn_of_people.png" height="300" width="175"></a> | <h3>Jinn of People</h3> _Tu as trouvé la carte Jinn du peuple qui te permet d'avoir 3 voeux. <br/> Tu peux me poser 3 questions mais la réponse sera donnée dans le groupe principale. <br/>Je vous dirais la vérité. Je déciderai si la réponse peut-être donnée ou non. <br/> Si c'est non, tu peux me poser une autre question. <br/>Dès que tu aura fais tes 3 voeux, Je retournerai dans ma fiole et j'irais chercher un nouveau maître._ <br/><br/> A jouer dans les 15 jours.<br/>Non transmissible.
 
+## Calamité 
+Carte | Description
+--|--
+<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png" height="300" width="175"></a> | <h3>Multiplication</h3> _Ton vote compte x5._ <br/><br/> A jouer avant la fin d'un vote. <br/>Non transmissible. <br/>Utilisable qu'une seule fois dans le jeu.
+
+## Death
+Carte | Description
+--|--
+<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png" height="300" width="175"></a> | <h3>Thanatos</h3> _Inflige la mort à qui bon te semble._ <br/><br/> A jouer n'importe quand. <br/>Non transmissible. <br/>Utilisable qu'une seule fois dans le jeu. <br/> Chance de réussite 90%.
+
+## Revive
+Carte | Description
+--|--
+<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png" height="300" width="175"></a> | <h3>Plume de Phenix</h3> _Permet de revenir à la vie._ <br/><br/> A jouer n'importe quand. <br/>Transmissible. <br/>Utilisable qu'une seule fois dans le jeu.
+
+
 ## Game Master Cards (Carte MJ)
 
 Carte | Description
