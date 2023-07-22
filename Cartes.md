@@ -37,12 +37,12 @@ Carte | Description
 ## Death
 Carte | Description
 --|--
-<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png" height="300" width="175"></a> | <h3>Thanatos</h3> _Inflige la mort à qui bon te semble._ <br/><br/> A jouer n'importe quand. <br/>Non transmissible. <br/>Utilisable qu'une seule fois durant le jeu. <br/> Chance de réussite 90%.
+<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png" height="300" width="175"></a> | <h3>Thanatos</h3> _Inflige la mort à qui bon te semble._ <br/><br/> A jouer n'importe quand durant la partie. <br/>Non transmissible. <br/>Utilisable qu'une seule fois durant le jeu. <br/> Chance de réussite 90%. (-10% par semaine écoulée après la mort du propriétaire de la carte)
 
 ## Revive
 Carte | Description
 --|--
-<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png" height="300" width="175"></a> | <h3>Plume de Phenix</h3> _Permet de revenir à la vie._ <br/><br/> A jouer n'importe quand. <br/>Transmissible. <br/>Utilisable qu'une seule fois durant le jeu.
+<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png" height="300" width="175"></a> | <h3>Plume de Phenix</h3> _Permet de revenir à la vie._ <br/><br/> A jouer n'importe quand durant la partie. <br/>Transmissible. <br/>Utilisable qu'une seule fois durant le jeu. <br/> Chance de réussite 100%. (-10% par semaine écoulée après la mort de la personne)
 
 
 ## Game Master Cards (Carte MJ)
