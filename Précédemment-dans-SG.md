@@ -1,5 +1,7 @@
 _Prochaine carte à trouver : Immunité._
 
+### Semaine 8
+* Victime de la semaine : Isabelle
 
 ### Semaine 7
 
