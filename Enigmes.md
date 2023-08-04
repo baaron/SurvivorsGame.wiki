@@ -2,7 +2,7 @@
 
 Dimanche 06.08.2023 je vous poserais une question. Pour trouver quoi répondre, suivez bien les indices
 
-* 1) L'indice se sur la page d'un livre dans la bibliothèque où tout est écrit.
+* 1) L'indice se situe sur la page d'un livre dans la bibliothèque où tout est écrit.
 * 2) Je n'arrive pas à le lire... c'est pleins de chiffres et de lettres¹
 * 3) Si tu cherche tu le trouvera sur 1 mur
 * 4) Si tu cherche bien tu la trouvera sur l'une 2 ces étagères
