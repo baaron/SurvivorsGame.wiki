@@ -33,6 +33,7 @@ Carte | Description
 Carte | Description
 --|--
 <a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/multiplication.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/multiplication.png" height="300" width="175"></a> | <h3>Multiplication</h3> _Ton vote compte x5._ <br/><br/> A jouer avant la fin d'un vote. <br/>Non transmissible. <br/>Utilisable qu'une seule fois durant le jeu.
+<a href="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png"><img src="https://github.com/baaron/SurvivorsGame/blob/main/cards/verso.png" height="300" width="175"></a> | <h3>Nope</h3> _Annule une carte jouée._ <br/><br/> A jouer n'importe quand durant la partie. <br/>Non transmissible. <br/>Utilisable qu'une seule fois durant le jeu.
 
 ## Death
 Carte | Description
