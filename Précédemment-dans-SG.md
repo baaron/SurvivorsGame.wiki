@@ -1,9 +1,19 @@
-_Prochaine carte à trouver : Immunité._
+_Carte à trouver en ce moment : Immunité._
+
+### Semaine 10
+* Victime de la semaine : Filipa
+* Première carte "Nope" trouvée dans l'énigme de la bibliothèque de Babel
+
+### Semaine 9
+* Victime de la semaine : Mathias 
 
 ### Semaine 8
 * Victime de la semaine : Isabelle
 
 ### Semaine 7
+* Victime de la semaine : Myling
+
+### Semaine 6
 
 * Mot croisé ! 5 cartes gagnée !
   * 2x Immunités, 1x Revive, 1x Death, 1x Vote
@@ -17,7 +27,7 @@ _Prochaine carte à trouver : Immunité._
   * Marigona
   * Dren 
 
-### Semaine 6
+### Semaine 5
 * Jinn of Illusion a été trouvé dans l'image en haut de la tour Burj Khalifa
 * Carte "Multiplication" a été trouvée grave à l'énigme : réponse : 5A
 * Réponse du Jinn of People :
@@ -26,7 +36,7 @@ _Prochaine carte à trouver : Immunité._
 > 3. Sacha
 * Victime de la semaine : Aldon
 
-### Semaine 5
+### Semaine 4
 * Réponse du Jinn of People : 
 > 1. Deux cartes immunités ont été utilisées depuis le début de la partie
 > 2. Il y a 15 sous groupes.
@@ -36,21 +46,21 @@ _Prochaine carte à trouver : Immunité._
 * Jinn of People à été trouvé 
 * Victime de la semaine : Timothy
 
-### Semaine 4
+### Semaine 3
 * Victime de la semaine : Marcus
 * Réponse du Jinn of People : Sacha
 
-### Semaine 3
+### Semaine 2
 * Victime de la semaine : Uyen
 
-### Semaine 2
+### Semaine 1
 * Première carte Jinn trouvée dans le texte de la page wiki.
 * Deuxième carte Jinn trouvée dans le texte WhatsApp.
 * Deuxième carte d’Immunité trouvée dans l'image WhatsApp.
 * Troisième carte Jinn trouvée ! (elle était en G4)
 * Première VRAIE Victime Julien et Gnaroum par aussi par compassion..
 
-### Semaine 1
+### Semaine 0
 * Première carte d’immunité trouvée dans mon statut WhatsApp.
 * Première victime du VOTE : Julien avec 25 votes.
 * Carte "Tutoriel Completed" a été jouée par le Maître du Jeu.
