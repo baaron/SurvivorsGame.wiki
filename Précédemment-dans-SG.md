@@ -1,4 +1,55 @@
-_Carte à trouver en ce moment : Immunité._
+📢📢📢 
+* Carte à trouver en ce moment : Immunité, Jinn of Illusion, Jinn of Omniscience, Jinn of People.
+
+📢📢📢
+
+
+
+## STATS 
+### Nombre de joueurs dans le jeu : 24
+
+**Carte en jeu** : 
+* Immunités : 3
+* Death : 1
+* Revive : 1
+* Vote x5 : 0
+* NOPE : 1
+
+## Précédemment dans SG : 
+
+### Semaine 19
+* Une carte Vote x5 été jouée
+* Une carte Nope a été jouée sur la carte Vote x5
+* Victime de la semaine : Hendrick
+* Jinn of Illusion, Jinn of Omniscience sont à nouveau disponible
+
+### Semaine 18
+* Victime de la semaine : Sepher
+* Plusieurs joueurs ont quitté le jeu dont Luca, Lewis, Andrea
+* Plusieurs cartes ont été gagnées avec le jeu du hasard 10000 dont : Immunité, Plume de phenix, Thanatos, NOPE et Vote x5
+
+### Semaine 17
+* Victime de la semaine : Steve
+
+### Semaine 16
+* Helin Utilise Revive 
+* Victime de la semaine : David
+
+### Semaine 15
+* Victime de la semaine : Helin
+
+### Semaine 14
+* Victime de la semaine : Valério
+
+### Semaine 13
+* Aucun votes
+
+### Semaine 12
+* Victime de la semaine : Tiby
+
+### Semaine 11
+* Victime de la semaine : Cédric, Sacha*
+* *Utilisation de la carte *Thanatos*
 
 ### Semaine 10
 * Victime de la semaine : Filipa
