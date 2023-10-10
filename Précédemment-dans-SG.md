@@ -1,5 +1,5 @@
 📢📢📢 
-* Carte à trouver en ce moment : Jinn of Illusion, Jinn of Omniscience.
+* Carte à trouver en ce moment : Jinn of Illusion, [Jinn of Omniscience](https://chat.whatsapp.com/CMqhfqki4Si0055ClkaS31).
 
 📢📢📢
 
