@@ -1,9 +1,7 @@
 📢📢📢 
-* Carte à trouver en ce moment : Immunité, Jinn of Illusion, Jinn of Omniscience, Jinn of People.
+* Carte à trouver en ce moment : Jinn of Illusion, Jinn of Omniscience.
 
 📢📢📢
-
-
 
 ## STATS 
 ### Nombre de joueurs dans le jeu : 24
